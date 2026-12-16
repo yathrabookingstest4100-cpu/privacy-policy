@@ -68,7 +68,7 @@
     </ul>
 
     <h2>7. Data Retention &amp; Account Deletion</h2>
-    <p>You can export your data anytime as PDF invoices, CSV reports, or Google Sheets. You can permanently delete your account and all cloud records directly inside the app via <strong>Settings &gt; Delete Account &amp; Data</strong>, or request deletion by email.</p>
+    <p>You can export your data anytime as PDF invoices, CSV reports, or Google Sheets. You can permanently delete your account and all cloud records directly inside the app via <strong>Settings &gt; Delete Account &amp; Data</strong>,</p>
 
     <div class="contact">
       <strong>Privacy &amp; Data Deletion Contact:</strong><br />
