@@ -1,20 +1,18 @@
-Privacy Policy for Yathra Bookings
-Effective Date: December 16, 2026
-Contact & Support Email: support@yathrabookings.com
-1. Overview & Data Ownership
-Yathra Bookings is built for tour operators, taxi dispatchers, and travel agencies to manage bookings, fleet expenses, invoices, and driver assignments. You retain full ownership of all business records you enter into the application. We never sell, rent, or trade your personal or customer data.
-2. Information We Collect & Google Sign-In
-Yathra Bookings uses Google Sign-In via Android Credential Manager to verify your identity without separate passwords. We receive only your Google profile name, email address, and profile photo to create your workspace and isolate your business records.
-3. Encryption in Transit & Cloud Security
-All booking records, vehicle registries, expenses, and agency brand profiles are encrypted in transit over HTTPS/TLS and stored in Google Firebase Firestore. Strict per-user security rules ensure only your authenticated Google account can access or modify your records.
-4. Google Sheets & Drive Integration
-When you optionally connect Google Sheets and Google Drive, Yathra Bookings requests permission strictly to sync and back up your bookings, trip sheets, and reports into a spreadsheet inside your own Google Drive. We never view, modify, or delete any unrelated files in your Drive.
-5. Advertising & Consent Controls
-To support ongoing maintenance and updates, Yathra Bookings displays Google AdMob banner and occasional invoice-triggered interstitial ads. AdMob may process advertising identifiers and diagnostics in accordance with Google policies and User Messaging Platform (UMP) consent choices, which you can update anytime in Settings > Ad Privacy Settings.
-6. Device Permissions & Local Security
-Media & Logos: Uses Android's zero-permission Photo Picker when selecting agency logos or receipt images.
-App Lock: Optional biometric or device PIN protection runs locally via Android BiometricPrompt and never leaves your device.
-7. Data Export & Account Deletion
-You can export bookings and reports as PDF, CSV, or Google Sheets at any time. You can permanently delete your account and all cloud records inside the app via Settings > Delete Account & Data, or request manual deletion by emailing support@yathrabookings.com.
-8. Email Support & Privacy Inquiries
-For technical assistance, bug reports, backup recovery help, privacy questions, or account deletion requests, contact our support team anytime by email at support@yathrabookings.com. We respond to all support and privacy requests as quickly as possible.
+Privacy Policy
+1. Introduction & Scope
+Welcome to Yathra Bookings. We are committed to protecting your privacy and ensuring transparency in how your business data is handled. This Privacy Policy outlines our practices regarding information collection, cloud security, and user rights when using our tour, travel, and fleet management application.
+2. Information We Collect
+When you sign in using Google Sign-In via Android Credential Manager, we access only your basic profile information (name, email address, and profile photo) to authenticate your account and securely partition your business records. All bookings, customer details, vehicles, expenses, and invoices you create belong entirely to you.
+3. Data Security & Encryption
+All data transmitted between your device and Google Firebase Firestore is protected with industry-standard encryption in transit (HTTPS/TLS). Access to your business database is governed by strict zero-trust security rules, ensuring that only your authenticated account can view or modify your data.
+4. Cloud Backups & Integrations
+Yathra Bookings provides optional integrations with Google Sheets and Google Drive solely to allow you to export and back up your booking reports into your personal Drive storage. We do not access, store, or view any unrelated files in your Google account.
+5. Advertisements & Analytics
+To keep the app continuously updated and accessible, Yathra Bookings displays non-intrusive banner and interstitial advertisements via Google AdMob. AdMob may utilize device identifiers and diagnostic data in accordance with Google's ad policies and User Messaging Platform (UMP) consent controls, which you can manage at any time under Settings > Ad Privacy Settings.
+6. Device Permissions
+• Photo Picker: Used strictly via Android's zero-permission picker when you attach agency logos or receipt photos.
+• Biometric Lock: Optional app lock verification is executed entirely on-device and never transmitted across the network.
+7. Data Deletion & Retention
+You maintain full control over your data. You can export your records at any time or permanently delete your account and all associated cloud data instantly using the "Delete Account & Data" option within app settings.
+8. Contact & Support
+If you have any questions, feedback, or require assistance regarding this Privacy Policy or your account data, please reach out to us at support@yathrabookings.com.
